@@ -7,10 +7,10 @@
 Summary:	Simple DirectMedia Layer 3 - Sample TrueType Font Library
 Name:		SDL3_ttf
 Version:	3.2.2
-Release:	1
+Release:	2
 License:	Zlib
 Group:		System/Libraries
-Url:		https://www.libsdl.org/projects/SDL3_ttf/
+Url:		https://github.com/libsdl-org/SDL_ttf
 Source0:	https://github.com/libsdl-org/SDL3_ttf/releases/download/release-%{version}/SDL3_ttf-%{version}.tar.gz
 
 BuildRequires:	pkgconfig(sdl3)
