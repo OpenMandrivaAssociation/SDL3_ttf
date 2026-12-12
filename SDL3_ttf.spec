@@ -15,6 +15,7 @@ Source0:	https://github.com/libsdl-org/SDL3_ttf/releases/download/release-%{vers
 
 BuildRequires:	pkgconfig(sdl3)
 BuildRequires:	pkgconfig(freetype2)
+BuildRequires:	make
 
 %description
 This is a sample library which allows you to use TrueType fonts in your SDL3
